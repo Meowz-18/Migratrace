@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+streamlit
+plotly
+prophet
+dask[dataframe]
+xgboost
+openpyxl
+jupyter
+pyarrow
